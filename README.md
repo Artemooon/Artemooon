@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm a full-stack Python developer from Ukraine. Focused on backend systems, databases, networking and blockchains.
+I'm a senior full-stack Python developer from Ukraine. Focused on backend systems, databases, networking and blockchains.
 
 I have experience building payments systems, web3 applications and complex b2b enterprise platforms.
 
