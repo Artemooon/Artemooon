@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**Artemooon/Artemooon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a full-stack Python developer from Ukraine. Focused on backend systems, databases, networking and blockchains.
 
-Here are some ideas to get you started:
+I have experience building payments systems, web3 applications and complex b2b enterprise platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I write detailed and practical technical articles about my experience developing backend systems. Check it out - https://medium.com/@artemooon
+
+## What I work with
+
+- Python, Django, DRF, Celery
+- Solana, EVM blockchains
+- PostgreSQL, Redis, Snowflake
+- React, Next.js, TypeScript
+- AWS, Docker, CI/CD
+
+## Open source
+
+- Contributing to [solana-py](https://github.com/michaelhly/solana-py), [django-payments](https://github.com/jazzband/django-payments)
+- I am the author of [django-solana-payments](https://github.com/Artemooon/django-solana-payments) and [snake-guard](https://github.com/Artemooon/snake-guard)
