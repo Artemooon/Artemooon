@@ -8,6 +8,7 @@ I write detailed and practical technical articles about my experience developing
 
 ## What I work with
 
+- GO, TypeScript
 - Python, Django, DRF, FastAPI, Celery
 - Solana, EVM blockchains
 - PostgreSQL, Redis, Snowflake
