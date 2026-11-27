@@ -12,7 +12,7 @@ I write detailed and practical technical articles about my experience developing
 - Python, Django, DRF, FastAPI, Celery
 - Solana, EVM blockchains
 - PostgreSQL, Redis, Snowflake
-- React, Next.js, TypeScript
+- React, Next.js
 - AWS, Docker, CI/CD
 
 ## Open source
